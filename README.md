@@ -152,4 +152,5 @@ Then open → `http://localhost:8501`
 
 ---
 
-⚡ Built with ❤️ using **Streamlit, Python, and AI** 
+
+⚡ Built with ❤️ using **Streamlit, Python** 
